@@ -256,4 +256,4 @@ Claude Code in VS Code: it formatted DECOMPOSITION.md from my own notes on how t
 
 I ran the notebook myself in Google Colab, top to bottom, and chose K = 200. Every number in this document was printed by my own notebook run, and a script checked them against results.json. The co-author line in my commits records the same AI help.
 
-What I did not delegate: the choice of the fee, the order of the work (decomposition committed first), and the final check of every section. I can explain each principle cited in §2 in my own words.
+What I did not delegate: the order of the work (decomposition committed first) and the final check of every section. Claude suggested K = 200 from the 4a table; I checked the table and agreed. I can explain each principle cited in §2 in my own words.
